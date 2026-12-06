@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "nav-misc",
           title: "Misc",
-          description: "I keep a three-year-old leopard gecko as a pet.",
+          description: "I have a three-year-old leopard gecko.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/misc/";
