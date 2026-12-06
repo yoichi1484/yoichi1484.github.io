@@ -5,6 +5,28 @@ github_repos:
   - yoichi1484/knowledge-sanitization
   - LivNLP/prompt-robustness
   - yoichi1484/subspace
-  - ahclab/reflection 
-  - yoichi1484/sake_embedding 
-  - yoichi1484/sake_dataset 
+  - ahclab/reflection
+  - yoichi1484/sake_embedding
+  - yoichi1484/sake_dataset
+
+repo_details:
+  tsukushiAI/self-organized-agent:
+    description: A LLM multi-agent framework toward ultra large-scale code generation and optimization.
+    language: Python
+  yoichi1484/knowledge-sanitization:
+    description: Official implementation of Knowledge Sanitization of Large Language Models.
+    language: Python
+  LivNLP/prompt-robustness:
+    description: Code for Evaluating the Robustness of Discrete Prompts.
+    language: Python
+  yoichi1484/subspace:
+    description: Implementation of Subspace Representations for Soft Set Operations and Sentence Similarities (NAACL 2024).
+    language: Python
+  ahclab/reflection:
+    description: Implementation of reflection-based word attribute transfers (ACL 2020 SRW).
+    language: Jupyter Notebook
+  yoichi1484/sake_embedding:
+    description: Pretrained word vectors and analogy tools for sake (Japanese rice wine).
+    language: Python
+  yoichi1484/sake_dataset:
+    description: A structured dataset of sake (Japanese rice wine), including alcohol content, rice polishing ratio, and other properties.
