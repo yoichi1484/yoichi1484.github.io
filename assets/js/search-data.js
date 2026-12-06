@@ -83,7 +83,7 @@ ninja.data = [{
           title: 'Our paper “Evaluating the Impact of Reviewer Guideline Design on LLM-Based Automated Peer...',
           description: "",
           section: "News",},{id: "news-our-paper-tail-competition-explains-scaling-in-best-of-n-sampling-for-verifiable-problems-has-been-accepted-to-neurips-2026",
-          title: 'Our paper “Tail Competition Explains Scaling in Best-of-N Sampling for Verifiable Problems” has...',
+          title: 'Our paper Tail Competition Explains Scaling in Best-of-N Sampling for Verifiable Problems has...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
