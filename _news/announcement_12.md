@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper "Tail Competition Explains Scaling in Best-of-N Sampling for Verifiable Problems" has been accepted to NeurIPS 2026 🎉
+Our paper [Tail Competition Explains Scaling in Best-of-N Sampling for Verifiable Problems](https://arxiv.org/abs/2610.19362) has been accepted to NeurIPS 2026 🎉
