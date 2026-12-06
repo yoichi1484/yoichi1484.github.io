@@ -2,7 +2,7 @@
 layout: page
 permalink: /misc/
 title: Misc
-description: I keep a three-year-old leopard gecko as a pet.
+description: I have a three-year-old leopard gecko.
 nav: true
 nav_order: 8
 ---
